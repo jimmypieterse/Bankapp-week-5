@@ -1,0 +1,117 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f2f5f7;
+    display: flex;
+    justify-content: center;
+    padding-top: 50px;
+}
+
+.container {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    width: 350px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.account-info {
+    background: #eef4ff;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    border: 1px solid #cddcff;
+}
+
+.account-info h3 {
+    margin: 0;
+    font-size: 18px;
+}
+
+.account-info p {
+    margin: 5px 0 0 0;
+    font-weight: bold;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+label {
+    font-weight: bold;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0 15px 0;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background: #0077ff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background: #005fcc;
+}
+
+.error {
+    color: red;
+    font-weight: bold;
+    text-align: center;
+}
+
+.success {
+    margin-top: 20px;
+    text-align: center;
+    padding: 15px;
+    border-radius: 8px;
+    background: #e6ffe6;
+    border: 1px solid #00aa00;
+}
+
+.success img {
+    width: 120px;
+    margin-bottom: 10px;
+}
+
+.hidden {
+    display: none;
+}
+
+
+
+
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 15px;
+}
+
+nav ul li a,
+nav ul a {
+  text-decoration: none;
+  color: #ef00df;
+  font-weight: bold;
+  padding: 6px 10px;
+  border-radius: 4px;
+   
+}
+
+nav ul li a:hover,
+nav ul a:hover {
+  background-color: #e0e0e0;
+}

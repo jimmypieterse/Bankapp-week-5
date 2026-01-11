@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Geld Overschrijven</title>
+    <link rel="stylesheet" href="OS.css">
+</head>
+<body>
+
+    <header>
+       
+        <h1>Overschrijvingen</h1>
+        <nav>
+            <ul>
+                <li><a href="opdr 1.html">Home</a></li>
+                <li><a href="dashboard.html">Rekeningen</a></li>
+                <li><a href="TG.html">Transactie geschiedenis</a></li>
+            </ul>
+        </nav>
+
+    <div class="container">
+
+        <div class="account-info">
+            <h3>Betalen (NLBANK67)</h3>
+            <p>Saldo: €<span id="saldoDisplay">900</span></p>
+        </div>
+
+        <h2>Geld Overschrijven</h2>
+
+        <form id="transferForm">
+            <label for="amount">Bedrag (€):</label>
+            <input type="number" id="amount" min="0.01" step="0.01" required>
+
+            <label for="toAccount">Naar rekeningnummer:</label>
+            <input type="text" id="toAccount" placeholder="NL00BANK0123456789" required>
+
+            <button type="submit">Overschrijven</button>
+        </form>
+
+        <p class="error" id="errorMessage"></p>
+
+        <div id="successMessage" class="success hidden">
+            <p>Transactie succesvol uitgevoerd!</p>
+        </div>
+    </div>
+
+    <script src="OS.js"></script>
+</body>
+</html>

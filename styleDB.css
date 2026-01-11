@@ -1,0 +1,50 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+}
+
+h1 {
+  color: #2c3e50;
+}
+
+.rekening {
+  border: 1px solid #ccc;
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 5px;
+}
+
+.saldo {
+  font-weight: bold;
+  color: #27ae60;
+}
+
+form {
+  margin-top: 20px;
+}
+
+input {
+  margin: 5px;
+  padding: 8px;
+}
+
+button {
+  padding: 8px 12px;
+  background: #2980b9;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #3498db;
+}
+
+a {
+  color: rgb(228, 75, 203);
+  text-decoration: none;
+  font-family: Arial, sans-serif;
+  font-size: 25px;
+
+}

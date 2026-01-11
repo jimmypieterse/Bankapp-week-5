@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transactiegeschiedenis</title>
+    <link rel="stylesheet" href="TG.css">
+</head>
+<body>
+
+    <h1>Transactiegeschiedenis</h1>
+
+    <div class="filters">
+        <select id="filterType">
+            <option value="alle">Alle transacties</option>
+            <option value="inkomend">Inkomend</option>
+            <option value="uitgaand">Uitgaand</option>
+        </select>
+
+        <select id="sortDate">
+            <option value="nieuwste">Nieuwste eerst</option>
+            <option value="oudste">Oudste eerst</option>
+        </select>
+    </div>
+
+    <div id="transactionList"></div>
+
+    <script src="TG.js"></script>
+</body>
+</html>

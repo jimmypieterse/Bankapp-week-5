@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <title>Rekeningbeheer Dashboard</title>
+  <link rel="stylesheet" href="styleDB.css">
+</head>
+<body>
+  <h1>Mijn Rekeningen</h1>
+  <div id="dashboard"></div>
+
+  <h2>Nieuwe rekening toevoegen</h2>
+  <form id="rekeningForm">
+    <input type="text" id="naam" placeholder="Rekeningnaam" required>
+    <input type="text" id="nummer" name="nummer" placeholder="Rekeningnummer" pattern="[0-9]+" required>
+    <input type="number" id="saldo" placeholder="Startsaldo" required>
+    <button type="submit">Toevoegen</button>
+  </form>
+  <footer>
+<a href="opdr 1.html">Terug naar Home</a>
+  </footer>
+
+  <script src="scriptDB.js"></script>
+</body>
+</html>
